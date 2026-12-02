@@ -37,6 +37,10 @@ Use `--max-depth` to limit the recursion depth.
   $ dnf install epel-release # For RHEL and derivatives enable EPEL first 
   $ dnf install libtree-ldd
   ```
+- openSUSE
+  ```console
+  $ zypper install libtree
+  ```
 - Ubuntu 22.04+
   ```console
   apt-get install libtree
